@@ -22,7 +22,7 @@ Selenium is a framework that is used to control web browser and automate web app
 ## 4- Download JDK (win 7)
 ## 5- Dowload Selenium Webdriver 
 ## 6- Selenium Jar File (compatibility with Firefox Browser)
-W## 7- hat is TestNG
+## 7- What is TestNG
 ## 8-the first test project
 ## 9-Selenium-Maven Project
 ## 10-What is ReportNG
