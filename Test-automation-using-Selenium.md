@@ -23,6 +23,7 @@ Selenium is a framework that is used to control web browser and automate web app
 ## 10-References
 
 - http://www.seleniumhq.org/
+- https://www.guru99.com/introduction-to-selenium.html
 - http://maven.apache.org/
 - https://reportng.uncommons.org/
 
