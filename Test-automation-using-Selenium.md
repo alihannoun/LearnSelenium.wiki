@@ -1,6 +1,6 @@
 # Welcome to the LearnSelenium wiki!
 ##  **Agenda**
-### 1- What is Selenium?  
+### ### 1- What is Selenium?  
 ### 2- History
 ### 3- Download JDK (win 7)
 ### 4- Dowload Selenium Webdriver 
