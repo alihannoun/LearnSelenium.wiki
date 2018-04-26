@@ -11,6 +11,7 @@
 1. What is ReportNG
 1. References
 ## 1- What is Selenium?  
+Selenium is a framework that is used to control web browser and automate web application testing. It is mainly used for Functional & Regression Testing.
 ## 2- History
 ## 3- Download JDK (win 7)
 ## 4- Dowload Selenium Webdriver 
