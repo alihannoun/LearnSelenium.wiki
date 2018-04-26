@@ -2,6 +2,7 @@
 ##  **Agenda**
 1. What is Selenium?  
 1. History
+1. Selenium’s Tool Suite
 1. Download JDK (win 7)
 1. Dowload Selenium Webdriver 
 1. Selenium Jar File (compatibility with Firefox Browser)
