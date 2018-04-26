@@ -1,5 +1,5 @@
 # Welcome to the LearnSelenium wiki!
-# **Agenda**
+##  **Agenda**
 1- What is Selenium?
    Selenium's Tools suite.
 2- Download JDK (win 7)
