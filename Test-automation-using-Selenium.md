@@ -21,3 +21,8 @@ Selenium is a framework that is used to control web browser and automate web app
 ## 8- Selenium-Maven Project
 ## 9- What is ReportNG
 ## 10-References
+
+- http://www.seleniumhq.org/
+- http://maven.apache.org/
+- https://reportng.uncommons.org/
+
