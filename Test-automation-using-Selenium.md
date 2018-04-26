@@ -4,12 +4,12 @@ What is Selenium?
 History
 1. Download JDK (win 7)
 1. Dowload Selenium Webdriver 
-Selenium Jar File (compatibility with Firefox Browser)
-What is TestNG
-the first test project
-Selenium-Maven Project
-What is ReportNG
-References
+1. Selenium Jar File (compatibility with Firefox Browser)
+1. What is TestNG
+1. the first test project
+1. Selenium-Maven Project
+1. What is ReportNG
+1. References
  
 ## 1- What is Selenium?  
 ## 2- History
