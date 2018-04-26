@@ -16,24 +16,17 @@
 ![Source: https://www.seleniumhq.org/](https://www.seleniumhq.org//images//big-logo.png)
 -
    
-
 Selenium is a framework that is used to control web browser and automate web application testing. It is mainly used for Functional & Regression Testing.
 ## 2- History
 ## 3- Selenium’s Tool Suite
 ## 4- Download JDK (win 7)
-
 ## 5- Dowload Selenium Webdriver 
+## 6- Selenium Jar File (compatibility with Firefox Browser)
+W## 7- hat is TestNG
+## 8-the first test project
+## 9-Selenium-Maven Project
+## 10-What is ReportNG
 
-Selenium Jar File (compatibility with Firefox Browser)
-## 6- 
-What is TestNG
-## 7- 
-the first test project
-## 8- 
-Selenium-Maven Project
-## 9- 
-What is ReportNG
-## 10-
 References
 
 - http://www.seleniumhq.org/
