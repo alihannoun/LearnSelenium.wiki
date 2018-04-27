@@ -28,9 +28,12 @@ Selenium is a framework that is used to control web browser and automate web app
 4) Selenium Grid 
 
  Versions of Selenium:
-Selenium 1.0 (Selenium IDE + Selenium RC + Selenium Grid) 
-Selenium 2.0   Selenium 1.0 + Selenium WebDriver (Selenium IDE + Selenium RC + Selenium WebDriver + Selenium Grid) 
-Selenium 3.0 (Selenium IDE + Selenium WebDriver + Selenium Grid) 
+
+Selenium 1.0 -->(Selenium IDE + Selenium RC + Selenium Grid) 
+
+Selenium 2.0 -->  Selenium 1.0 + Selenium WebDriver = (Selenium IDE + Selenium RC + Selenium WebDriver + Selenium Grid) 
+
+Selenium 3.0 -->(Selenium IDE + Selenium WebDriver + Selenium Grid) 
 
 
 ## 4- Download JDK (win 7)
