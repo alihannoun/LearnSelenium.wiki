@@ -28,7 +28,7 @@ _**Selenium Componenets:**_
 
 4) Selenium Grid 
 
-**_Versions of Selenium:_**
+**_Selenium versions:_**
 
 **Selenium 1.0** -->(Selenium IDE + Selenium RC + Selenium Grid) 
 
