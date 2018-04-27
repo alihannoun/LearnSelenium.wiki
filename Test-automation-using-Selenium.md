@@ -27,9 +27,10 @@ To create and execute Java scripts and programs it is necessary  to download and
 **Step 2:** You must accept the Oracle Binary Code License Agreement for Java SE, and Download JDK version according to your operating system environment
 
 **Step3:** install the java program for example windows: (double click and Follow the regular process of installation)
-**Step4:** create an environment variable JDK_HOME and point it to the installation directory.  And  add %JDK_HOME%/bin to PATH variable
-**Step5:** open cmd window and type “java -version” to show the installed version
 
+**Step4:** create an environment variable JDK_HOME and point it to the installation directory.  And  add %JDK_HOME%/bin to PATH variable
+
+**Step5:** open cmd window and type “java -version” to show the installed version
 
 ## 5- Dowload Selenium Webdriver 
 ## 6- Selenium Jar File (compatibility with Firefox Browser)
