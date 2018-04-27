@@ -19,6 +19,13 @@
 Selenium is a framework that is used to control web browser and automate web application testing. It is mainly used for Functional & Regression Testing.
 ## 2- History
 ## 3- Selenium’s Tool Suite
+1) Selenium IDE 
+
+2) Selenium RC 
+
+3) Selenium WebDriver 
+
+4) Selenium Grid 
 ## 4- Download JDK (win 7)
 To create and execute Java scripts and programs it is necessary  to download and install java software (JDK) and set environment Path (path Variable) so  java software is used from any directory in the computer .
 
