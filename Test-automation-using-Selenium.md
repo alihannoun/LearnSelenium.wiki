@@ -20,6 +20,16 @@ Selenium is a framework that is used to control web browser and automate web app
 ## 2- History
 ## 3- Selenium’s Tool Suite
 ## 4- Download JDK (win 7)
+To create and execute Java scripts and programs it is necessary  to download and install java software (JDK) and set environment Path (path Variable) so  java software is used from any directory in the computer .
+****Step1: open the website http://www.oracle.com/technetwork/java/javase/downloads/index.html.
+
+
+****Step 2: You must accept the Oracle Binary Code License Agreement for Java SE, and Download JDK version according to your operating system environment
+****Step3: install the java program for example windows: (double click and Follow the regular process of installation)
+****Step4: create an environment variable JDK_HOME and point it to the installation directory.  And  add %JDK_HOME%/bin to PATH variable
+****Step5: open cmd window and type “java -version” to show the installed version
+
+
 ## 5- Dowload Selenium Webdriver 
 ## 6- Selenium Jar File (compatibility with Firefox Browser)
 ## 7- What is TestNG
