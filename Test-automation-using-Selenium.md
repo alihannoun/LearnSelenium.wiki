@@ -4,7 +4,7 @@
 1. History
 1. Selenium’s Tool Suite
 1. Download JDK (win 7)
-1. Dowload Selenium Webdriver 
+1. Selenium Webdriver 
 1. Selenium Jar File (compatibility with Firefox Browser)
 1. What is TestNG
 1. the first test project
@@ -50,7 +50,30 @@ To create and execute Java scripts and programs it is necessary  to download and
 
 **Step5:** open cmd window and type “java -version” to show the installed version
 
-## 5- Dowload Selenium Webdriver 
+## 5- Selenium Webdriver 
+_**### Advantages of Selenium WebDriver**_
+To create and executive test cases, Selenium WebDriver supports:
+1-	 various operating systems:
+For Examples: MS Windows, Linux, Macintosh etc...,
+2-	various browsers 
+For Examples: MS IE/MS Edge, Mozilla Firefox, Good Chroma, Opera, Safari, etc.,
+3-	various Programming platforms 
+For examples: Java, Python, C#.NET, Perl, PHP, etc
+4-	testing with the help of a Testing Framework
+5-	Batch Testing, Data Driven Testing, Cross Browser Testing and Database Testing.
+Batch Testing: A laboratory testing procedure in which one test is done simultaneously on multiple specimens [1]
+Data Driven Testing: The simplest explanation of data-driven testing is this: data that is external to your functional tests is loaded and used to extend your automated test cases.[2]
+A data-driven test works as follows:
+1.	A set of data is read from a file
+2.	Data is processed, actions are simulated
+3.	Real results are compared against the expected results
+4.	Next set of data is read and the process is repeated until all the data is consumed [3]
+Cross Browser Testing: is a platform as a service (PaaS) that enables users to automate their website or web application testing on real desktop and mobile browsers.[4]
+
+Database Testing: Database Testing is checking the schema, tables, triggers, etc. of the database under test. It may involve creating complex queries to load/stress test the database and check its responsiveness. It Checks data integrity and consistency.[5]
+
+
+_**### Dowload Selenium Webdriver**_
 ## 6- Selenium Jar File (compatibility with Firefox Browser)
 ## 7- What is TestNG
 ## 8-the first test project
@@ -58,7 +81,11 @@ To create and execute Java scripts and programs it is necessary  to download and
 ## 10-What is ReportNG
 
 References
-
+- [1] * http://groups.molbiosci.northwestern.edu/holmgren/Glossary/Definitions/Def-B/batch_testing.html *
+- [2] * https://smartbear.com/de/learn/automated-testing/introduction-to-data-driven-testing/*
+- [3] *https://www.oshyn.com/blogs/2012/december/data_driven_or_functional_decomposition_testing_method__which_is_right_for_you_*
+- [4] * https://en.wikipedia.org/wiki/CrossBrowserTesting*
+- [5] * https://www.guru99.com/data-testing.html*          
 - http://www.seleniumhq.org/
 - https://www.guru99.com/introduction-to-selenium.html
 - http://maven.apache.org/
