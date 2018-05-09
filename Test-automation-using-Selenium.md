@@ -90,6 +90,8 @@ _**### Dowload Selenium Webdriver**_
 ## 10-What is ReportNG
 
 References
+- watch this informative video
+https://www.youtube.com/watch?v=_zglO3tbiYc&list=PLyGqUe6Oa_5HH_ARw3Zkhqs91KNmAV9fy
 - [1] * http://groups.molbiosci.northwestern.edu/holmgren/Glossary/Definitions/Def-B/batch_testing.html *
 - [2] * https://smartbear.com/de/learn/automated-testing/introduction-to-data-driven-testing/*
 - [3] *https://www.oshyn.com/blogs/2012/december/data_driven_or_functional_decomposition_testing_method__which_is_right_for_you_*
