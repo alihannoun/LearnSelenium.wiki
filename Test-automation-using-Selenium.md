@@ -53,9 +53,12 @@ To create and execute Java scripts and programs it is necessary  to download and
 ## 5- Selenium Webdriver 
 _**### Advantages of Selenium WebDriver**_
 To create and executive test cases, Selenium WebDriver supports:
+
 1-	 various operating systems:
+
 For Examples: MS Windows, Linux, Macintosh etc...,
-2-	various browsers 
+
+2-	various browsers \n
 For Examples: MS IE/MS Edge, Mozilla Firefox, Good Chroma, Opera, Safari, etc.,
 3-	various Programming platforms 
 For examples: Java, Python, C#.NET, Perl, PHP, etc
