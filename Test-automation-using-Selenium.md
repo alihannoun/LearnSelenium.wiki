@@ -54,18 +54,18 @@ To create and execute Java scripts and programs it is necessary  to download and
 _**### Advantages of Selenium WebDriver**_
 To create and executive test cases, Selenium WebDriver supports:
 
-1-	 various operating systems:
+**1-**	 various operating systems:
 For Examples: MS Windows, Linux, Macintosh etc...,
 
-2-	various browsers \n
+**2-**	various browsers \n
 For Examples: MS IE/MS Edge, Mozilla Firefox, Good Chroma, Opera, Safari, etc.,
 
-3-	various Programming platforms 
+**3-**	various Programming platforms 
 For examples: Java, Python, C#.NET, Perl, PHP, etc
 
-4-	testing with the help of a Testing Framework
+**4-**	testing with the help of a Testing Framework
 
-5-	Batch Testing, Data Driven Testing, Cross Browser Testing and Database Testing.
+**5-**	Batch Testing, Data Driven Testing, Cross Browser Testing and Database Testing.
 
 **Batch Testing:** A laboratory testing procedure in which one test is done simultaneously on multiple specimens [1]
 
