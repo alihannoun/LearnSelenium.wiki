@@ -58,7 +58,7 @@ To create and executive test cases, Selenium WebDriver supports:
 For Examples: MS Windows, Linux, Macintosh etc...,
 
 **2-**	various browsers \n
-For Examples: MS IE/MS Edge, Mozilla Firefox, Good Chroma, Opera, Safari, etc.,
+For Examples: MS IE/MS Edge, Mozilla Firefox, Google Chrome, Opera, Safari, etc.,
 
 **3-**	various Programming platforms 
 For examples: Java, Python, C#.NET, Perl, PHP, etc
